@@ -1,0 +1,90 @@
+.header {
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  height: 60px;
+}
+.header .logo {
+  width: 60px;
+}
+.header .search {
+  all: unset;
+  margin-right: 10px;
+  flex: 1 1 250px;
+  /* max-width: 80%; */
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  margin: 0 10px;
+  padding: 5px 20px;
+  transition: 0.3s;
+  color: var(--text-primary);
+}
+.features {
+  flex: 0 1 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.features .watchlist {
+  min-width: 80px;
+}
+.features .favorite,
+.features .watchlist,
+.features .filter {
+  text-decoration: none;
+  color: var(--text-primary);
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 5px;
+  border-radius: 4px;
+}
+.features .favorite:hover,
+.features .watchlist:hover,
+.features .filter:hover,
+.header .signBtn:hover {
+  color: var(--primary-color);
+}
+
+.header .signBtn {
+  all: unset;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 4px;
+  padding: 5px 5px;
+  min-width: 50px;
+}
+.features .favorite,
+.features .watchlist,
+.features .filter {
+  display: none;
+}
+
+@media (max-width: 480px) {
+}
+
+@media (min-width: 481px) and (max-width: 576px) {
+  .features .watchlist {
+    display: flex;
+  }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+  .features .favorite,
+  .features .watchlist {
+    display: flex;
+  }
+}
+
+@media (min-width: 768px) {
+  .features .favorite,
+  .features .watchlist,
+  .features .filter {
+    display: flex;
+  }
+}

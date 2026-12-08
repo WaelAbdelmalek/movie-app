@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Backgrounds */
+  --bg-primary: #121212;
+  --bg-secondary: #151b2b;
+  --bg-card: #1a1a1a;
+  --bg-blue: #5696eb;
+  /* Accent Colors */
+  --primary-color: #e50914;
+  --rating-color: #f5c518;
+
+  /* Text */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+
+  /* Borders */
+  --border-color: #293244;
+  --hover: #2b2b2b;
+}
+.App {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+.container {
+  width: 100%;
+  margin-inline: auto;
+  padding: 20px 15px;
+}
+
+@media (min-width: 481px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 769px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1025px) {
+  .container {
+    max-width: 1200px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1500px;
+  }
+}
+.active {
+  color: var(--primary-color);
+}
+.ErrorDiv,
+.loadingDiv {
+  height: 100vh;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+}
+.ErrorDiv span,
+.loadingDiv span {
+  margin: auto;
+}

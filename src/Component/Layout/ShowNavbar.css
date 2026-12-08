@@ -1,0 +1,62 @@
+.showNavbar {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 50px;
+}
+.showNavbar .links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
+  margin: 0 auto;
+}
+
+.showNavbar .links .navLink {
+  margin: 0 10px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background-color: #1a1f27;
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: 0.3s;
+}
+.showNavbar .links .navLink:hover {
+  color: var(--primary-color);
+}
+.showNavbar .navLink.active {
+  color: var(--primary-color);
+}
+@media (min-width: 991px) {
+  .showNavbar .links {
+    justify-content: center;
+  }
+  .showNavbar .links .navLink {
+    margin: 0 50px;
+  }
+}
+
+.showNavbar .leftAngle {
+  position: absolute;
+  cursor: pointer;
+
+  left: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.showNavbar .rightAngle {
+  position: absolute;
+  right: 5px;
+  cursor: pointer;
+  top: 50%;
+  transform: translateY(-50%);
+}
+@media (min-width: 491px) {
+  .showNavbar .rightAngle,
+  .showNavbar .leftAngle {
+    display: none;
+  }
+}

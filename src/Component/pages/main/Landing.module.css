@@ -1,0 +1,144 @@
+.home {
+  padding: 0;
+}
+.wrapper {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  position: relative;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+.wrapperItem,
+.wrapperItemMovie,
+.wrapperItemShow {
+  min-width: 100%;
+
+  min-height: 0;
+
+  position: relative;
+  z-index: 1;
+}
+.wrapperItem {
+  height: calc(100vh - 110px);
+}
+.wrapperItemMovie,
+.wrapperItemShow {
+  height: calc(100vh - 160px);
+}
+
+.wrapperItem::before,
+.wrapperItemMovie::before,
+.wrapperItemShow::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgb(0, 0, 0, 0.5);
+  z-index: 2;
+  scroll-snap-align: start;
+}
+.item,
+.itemMovie,
+.itemShow {
+  min-width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  padding: 50px 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column-reverse;
+}
+.item {
+  min-height: calc(100vh - 110px);
+}
+.itemMovie,
+.itemShow {
+  min-height: calc(100vh - 160px);
+}
+
+.posterLink {
+  z-index: 100;
+  cursor: pointer;
+}
+.poster {
+  width: 30vh;
+  height: 40vh;
+  border-radius: 8px;
+}
+.detailsLink {
+  text-decoration: none;
+}
+.details {
+  width: 30vh;
+  line-height: 1.5;
+  z-index: 100;
+  margin-bottom: 10px;
+}
+.details .name {
+  text-align: start;
+  color: var(--text-primary);
+  display: inline;
+}
+.details .vote {
+  position: relative;
+
+  text-decoration: none;
+  color: var(--text-secondary);
+  /* text-align: end; */
+  display: inline;
+  margin-left: 40px;
+}
+.details .vote::before {
+  position: absolute;
+  content: "\f005";
+  font-weight: bold;
+  font-family: "Font Awesome 7 Free";
+  top: 50%;
+  left: -25px;
+  transform: translateY(-50%);
+  color: var(--rating-color);
+}
+.topMovie,
+.trindingWeek,
+.nowPlaying,
+.popularMovie,
+.trindingDay,
+.upComming,
+/* ++++++++++++++++++++++++++++++++++++++ */
+
+.topShow,
+.airingToday,
+.popularShow,
+.onTheAir {
+  margin: 50px 0;
+}
+.boxes {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+.boxes div {
+  scroll-snap-align: start;
+  min-width: 250px;
+}
+.topMovieHeader,
+.nowPlayingHeader,
+.PopularMovieHeader,
+.trindingWeekHeader,
+.trindingDayHeader,
+.upCommingHeader,
+/* ++++++++++++++++++++++++++++++++++++++ */
+.topShowHeader,
+.airingTodayHeader,
+.PopularShowHeader,
+.OnTheAirHeader {
+  margin-bottom: 20px;
+}
